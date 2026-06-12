@@ -1,0 +1,148 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body{
+    background: #fffaf2;
+    color: #333;
+}
+
+/* Header */
+header{
+    background: #6b3e26;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+}
+
+.logo h1{
+    font-size: 28px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #ffd700;
+}
+
+/* Banner */
+.banner{
+    height: 450px;
+    background: url("../images/banner.jpg") center/cover;
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.banner h2{
+    font-size: 45px;
+}
+
+.banner p{
+    font-size: 22px;
+    margin: 15px;
+}
+
+.btn{
+    background: #ffd700;
+    color: #6b3e26;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+.btn:hover{
+    background: white;
+}
+
+/* Products */
+.products{
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.products h2{
+    color: #6b3e26;
+    margin-bottom: 30px;
+}
+
+.product-box{
+    display: inline-block;
+    width: 250px;
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #ccc;
+}
+
+.product-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-box h3{
+    margin-top: 15px;
+    color: #6b3e26;
+}
+
+/* Offer Section */
+.offer{
+    background: #6b3e26;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Footer */
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Design */
+@media(max-width:768px){
+
+header{
+    flex-direction: column;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    display: block;
+    margin: 8px 0;
+}
+
+.banner h2{
+    font-size: 30px;
+}
+
+.banner p{
+    font-size: 18px;
+}
+
+.product-box{
+    width: 90%;
+}
+
+}
